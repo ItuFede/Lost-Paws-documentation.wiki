@@ -1,6 +1,6 @@
 # Diagrama de casos de uso
 
-![casoDeUsoPoC drawio](https://github.com/user-attachments/assets/60f5a9a6-1554-4c2e-bb7b-106375ff4de8)
+![CasoDeUso-PoC drawio](https://github.com/user-attachments/assets/f088641e-3b0f-4183-8a56-63d2ae53d652)
 
 ## Casos de uso
 
