@@ -1,25 +1,40 @@
 # Diagrama de casos de uso
 
-![image](https://github.com/user-attachments/assets/fd182372-2dee-4150-8317-c2a86e5afffa)
+![image](https://github.com/user-attachments/assets/f75f134d-0205-41cc-887c-e452a4fc9a72)
 
-## Casos de uso
 
-### Ver pantalla inicio
-Con esta funcionalidad un usuario visualiza la mascota encontrada
-* El usuario ingresa en la aplicación.
-* Puede ver informacion sobre la aplicación.
+## Caso de Uso: Encontrar Mascota
 
-### Encontrar mascota
-Con esta funcionalidad un usuario visualiza la mascota encontrada
-* El usuario escanea el código QR de la chapita de la mascota
-* El usuario puede ver en el mapa el lugar donde se perdio al principio y donde esta ahora junto con la informacion del dueño.
+**Descripción**: Esta funcionalidad permite a un usuario visualizar la mascota encontrada.
 
-### Ver veterinarias
-Con esta funcionalidad un usuario visualiza las veterinarias
-* El usuario ingresa en la aplicación.
-* Selecciona la categorias de veterinarias y puede ver todas las veterinarias junto con un filtro.
+**Actores**: Usuario
 
-### Ver mascotas perdidas
-Con esta funcionalidad un usuario visualiza las mascotas perdidas
-* El usuario ingresa en la aplicación.
-* Selecciona la categorias de perdidos y puede ver las mascotas perdidas cerca de su zona o más lejos.
+**Flujo Principal**:
+1. El usuario escanea el código QR de la chapita de la mascota.
+2. El sistema muestra la información de la mascota, incluyendo el lugar donde se perdió inicialmente y su ubicación actual.
+3. El usuario visualiza en un mapa la ubicación de donde se perdió por primera vez y la posición actual, junto con la información del dueño.
+
+---
+
+## Caso de Uso: Ver Veterinarias
+
+**Descripción**: Esta funcionalidad permite a un usuario visualizar las veterinarias disponibles.
+
+**Actores**: Usuario
+
+**Flujo Principal**:
+1. El usuario ingresa a la aplicación.
+2. El usuario selecciona la categoría de veterinarias.
+
+---
+
+## Caso de Uso: Ver Mascotas Perdidas
+
+**Descripción**: Esta funcionalidad permite a un usuario visualizar las mascotas perdidas.
+
+**Actores**: Usuario
+
+**Flujo Principal**:
+1. El usuario ingresa a la aplicación.
+2. El usuario selecciona la categoría de mascotas perdidas.
+3. El sistema muestra una lista de mascotas perdidas cercanas a su ubicación.
