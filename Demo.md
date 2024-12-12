@@ -1,1 +1,1 @@
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/Eh4rJmzKXj8/0.jpg)](https://www.youtube.com/watch?v=Eh4rJmzKXj8)
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/Eh4rJmzKXj8/hqdefault.jpg)](https://www.youtube.com/watch?v=Eh4rJmzKXj8)
